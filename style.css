@@ -6,3 +6,5 @@ main:focus{outline:none}.tile-list [aria-pressed=true]{border:2px solid var(--te
 
 /* Static route overlay follows the rendered tile positions at every width. */
 .plan-map{position:relative}.plan-route{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;overflow:visible}.plan-route line{stroke:#835600;stroke-width:4;stroke-linecap:round;vector-effect:non-scaling-stroke}.plan-route .repair-line{stroke-dasharray:7 5}.plan-route circle{fill:#fff;stroke:#835600;stroke-width:3;vector-effect:non-scaling-stroke}.route-key{margin:12px 0 0}.contrast .plan-route line,.contrast .plan-route circle{stroke:#001b22}.plan-map button{overflow-wrap:anywhere}
+
+.action-option button{width:100%;text-align:left}.action-reason{margin:8px 0 0;color:var(--muted)}.action-option{min-width:0}h1[tabindex="-1"]:focus{outline:3px solid var(--teal);outline-offset:5px}
